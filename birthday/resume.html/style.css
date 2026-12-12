@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e8edf3;
+    padding: 30px;
+}
+
+.resume {
+    max-width: 850px;
+    margin: auto;
+    background-color: white;
+    padding: 40px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+header {
+    text-align: center;
+    background-color: #e0e2e4;
+    color: rgb(60, 19, 126);
+    padding: 30px;
+    border-radius: 8px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    margin: 8px 0;
+}
+
+.contact {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+section {
+    margin-top: 25px;
+}
+
+h2 {
+    color: #17365d;
+    border-bottom: 2px solid #17365d;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: #333;
+    margin-bottom: 5px;
+}
+
+section p {
+    line-height: 1.6;
+    color: #444;
+}
+
+.item {
+    margin-bottom: 15px;
+}
+
+ul {
+    padding-left: 25px;
+}
+
+ul li {
+    margin-bottom: 8px;
+    color: #444;
+}
+
+@media print {
+    body {
+        background-color: white;
+        padding: 0;
+    }
+
+    .resume {
+        box-shadow: none;
+        width: 100%;
+    }
+}
